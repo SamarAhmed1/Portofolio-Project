@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Samar Ahmed — Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Mono:wght@400;500&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ── CURSOR ── -->
+  <div id="cursor"></div>
+  <div id="cursor-trail"></div>
+
+  <!-- ── NAV ── -->
+  <nav id="nav">
+    <div class="nav-inner">
+      <a class="nav-brand" href="#hero">SA<span>.</span></a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#github">GitHub</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-right">
+        <button id="theme-btn" aria-label="Toggle theme">
+          <span class="sun">☀</span><span class="moon">◑</span>
+        </button>
+        <button class="nav-hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-menu" id="mobile-menu">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#github">GitHub</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <!-- ── HERO ── -->
+  <section id="hero">
+    <div class="hero-bg">
+      <canvas id="matrix-canvas"></canvas>
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-eyebrow" data-reveal>Computer Science · Cybersecurity · AUC</p>
+      <h1 class="hero-name" data-reveal>
+        <span>Samar</span><br/>
+        <em>Ahmed</em>
+      </h1>
+      <p class="hero-tagline" data-reveal>Building secure systems · Exploring intelligent machines</p>
+      <div class="hero-links" data-reveal>
+        <a href="#projects" class="btn-cta">View My Work</a>
+        <a href="mailto:Samarthabet@aucegypt.edu" class="btn-ghost">Get In Touch</a>
+      </div>
+      <div class="hero-socials" data-reveal>
+        <a href="https://github.com/SamarAhmed1" target="_blank" rel="noopener" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+        </a>
+        <a href="https://www.linkedin.com/in/samar-ashraf-mohamed-thabet-ahmed" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="hero-photo-wrap" data-reveal>
+      <div class="hero-photo-ring"></div>
+      <img src="assets/profile.jpg" alt="Samar Ahmed" class="hero-photo" />
+    </div>
+    <a href="#about" class="scroll-indicator">
+      <div class="scroll-dot"></div>
+      <span>scroll</span>
+    </a>
+  </section>
+
+  <!-- ── ABOUT ── -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-label">01 — About</div>
+      <h2 class="section-title">Who I Am</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>Computer Science undergraduate specialising in <strong>Cybersecurity</strong> at the American University in Cairo, seeking internship opportunities to apply skills in development, automation, system design, and scalable infrastructure.</p>
+          <p>Passionate about <strong>cybersecurity</strong>, robotics, AI-driven simulation, and emerging technologies such as cloud monitoring and teleoperation.</p>
+          <div class="about-facts">
+            <div class="fact"><span class="fact-n">3+</span><span>Years Coding</span></div>
+            <div class="fact"><span class="fact-n">10+</span><span>Projects</span></div>
+            <div class="fact"><span class="fact-n">5+</span><span>Languages</span></div>
+          </div>
+        </div>
+        <div class="about-education">
+          <h3>Education</h3>
+          <div class="edu-card">
+            <div class="edu-icon">🎓</div>
+            <div>
+              <strong>American University in Cairo (AUC)</strong>
+              <p>B.Sc. Computer Science · Specialisation in Cybersecurity</p>
+              <p class="edu-date">Expected: February 2027</p>
+              <p class="edu-courses">Software Engineering · Web-Based Systems · Computer Architecture · Digital Design · Digital Forensics · Cybersecurity · Network Security</p>
+            </div>
+          </div>
+          <div class="edu-card">
+            <div class="edu-icon">💼</div>
+            <div>
+              <strong>Internship Ready</strong>
+              <p>Actively seeking opportunities in Cybersecurity, Software Engineering, and Systems Design</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── QUOTE ── -->
+  <section id="quote-section" class="section-quote">
+    <div class="container">
+      <div class="quote-box">
+        <div class="quote-mark">"</div>
+        <div id="quote-content">
+          <p id="quote-text">Loading inspiration...</p>
+          <footer id="quote-author">—</footer>
+        </div>
+        <button id="new-quote-btn" class="btn-ghost small">New Quote</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── SKILLS ── -->
+  <section id="skills" class="section section-dark">
+    <div class="container">
+      <div class="section-label light">02 — Skills</div>
+      <h2 class="section-title light">Technical Arsenal</h2>
+      <div class="skills-container">
+        <div class="skill-category">
+          <h4>Languages</h4>
+          <div class="skill-pills">
+            <span>Python</span><span>C</span><span>C++</span><span>C#</span>
+            <span>Java</span><span>JavaScript</span><span>TypeScript</span>
+            <span>HTML/CSS</span><span>SQL</span><span>Verilog</span><span>Assembly</span>
+          </div>
+        </div>
+        <div class="skill-category">
+          <h4>Tools & Frameworks</h4>
+          <div class="skill-pills">
+            <span>NVIDIA Isaac Sim</span><span>Grafana</span><span>Wireshark</span>
+            <span>React</span><span>React Native</span><span>Docker</span>
+            <span>Git</span><span>Vivado</span><span>Cisco Packet Tracer</span>
+            <span>Unity</span><span>Arduino</span><span>Raspberry Pi</span>
+          </div>
+        </div>
+        <div class="skill-category">
+          <h4>Concepts</h4>
+          <div class="skill-pills">
+            <span>Agile</span><span>OOP</span><span>Network Security</span>
+            <span>Incident Management</span><span>Teleoperation</span>
+            <span>Automation</span><span>Version Control</span><span>DNS Security</span>
+            <span>MITM Attacks</span><span>Penetration Testing</span>
+          </div>
+        </div>
+        <div class="skill-category">
+          <h4>Languages Spoken</h4>
+          <div class="skill-pills">
+            <span>Arabic (Native)</span><span>English (Fluent)</span>
+          </div>
+        </div>
+      </div>
+      <div class="add-skill-row">
+        <input id="skillInput" type="text" placeholder="Add a skill..." autocomplete="off" />
+        <button id="addSkillBtn" class="btn-cta small">+ Add</button>
+      </div>
+      <div id="custom-pills" class="skill-pills custom-pills"></div>
+    </div>
+  </section>
+
+  <!-- ── EXPERIENCE ── -->
+  <section id="experience" class="section">
+    <div class="container">
+      <div class="section-label">03 — Experience</div>
+      <h2 class="section-title">Where I've Worked</h2>
+      <div class="timeline">
+
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div class="tl-card">
+            <div class="tl-header">
+              <h3>AI Research Intern</h3>
+              <span class="tl-date">Jun – Aug 2025</span>
+            </div>
+            <p class="tl-org">NVIDIA · Remote</p>
+            <ul>
+              <li>Worked on teleoperation pipelines using NVIDIA Isaac Sim for robotic simulation environments.</li>
+              <li>Contributed to Grafana dashboards for system monitoring and anomaly detection.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div class="tl-card">
+            <div class="tl-header">
+              <h3>MATE ROV Software Lead</h3>
+              <span class="tl-date">2024 – Present</span>
+            </div>
+            <p class="tl-org">AUC ROV Team</p>
+            <ul>
+              <li>Led software development for an underwater ROV: sensor fusion, thrust control, and GUI.</li>
+              <li>Implemented computer vision for real-time telemetry and advanced control.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div class="tl-card">
+            <div class="tl-header">
+              <h3>Teaching Assistant</h3>
+              <span class="tl-date">Spring 2025</span>
+            </div>
+            <p class="tl-org">AUC Department of Computer Science</p>
+            <ul>
+              <li>Assisted in lab sessions for introductory programming courses (Python, C++).</li>
+              <li>Held weekly office hours and graded assignments for 40+ students.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div class="tl-card">
+            <div class="tl-header">
+              <h3>Freelance Web Developer</h3>
+              <span class="tl-date">2023 – Present</span>
+            </div>
+            <p class="tl-org">Self-Employed</p>
+            <ul>
+              <li>Built responsive websites and web apps for local clients using React and vanilla JS.</li>
+              <li>Delivered projects with full CI/CD via GitHub Actions and Netlify deployments.</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── PROJECTS ── -->
+  <section id="projects" class="section section-dark">
+    <div class="container">
+      <div class="section-label light">04 — Projects</div>
+      <h2 class="section-title light">What I've Built</h2>
+      <div class="projects-grid">
+
+        <div class="project-card" data-tag="Robotics">
+          <div class="project-tag">Robotics</div>
+          <h3>MATE ROV</h3>
+          <p>Led software development for an underwater ROV with sensor input, thrust control, and GUI. Implemented computer vision for real-time telemetry.</p>
+          <div class="project-tech"><span>Python</span><span>OpenCV</span><span>Raspberry Pi</span></div>
+          <button class="project-expand btn-ghost small">Details ↓</button>
+          <ul class="project-detail-list" hidden>
+            <li>Multi-sensor data fusion and IMU integration for orientation tracking.</li>
+            <li>Real-time GUI for surface operator control and live video stream.</li>
+            <li>Competed in MATE ROV international competition.</li>
+          </ul>
+        </div>
+
+        <div class="project-card" data-tag="Cybersecurity">
+          <div class="project-tag">Cybersecurity</div>
+          <h3>DNS Cache Poisoning Lab</h3>
+          <p>Implemented a full Kaminsky-style DNS cache poisoning attack and defence using DNSSEC across three VMs.</p>
+          <div class="project-tech"><span>Python</span><span>Scapy</span><span>BIND9</span><span>Kali Linux</span></div>
+          <button class="project-expand btn-ghost small">Details ↓</button>
+          <ul class="project-detail-list" hidden>
+            <li>Attacker (Kali), BIND9 resolver, and victim Ubuntu VMs in VirtualBox.</li>
+            <li>Defended with DNSSEC zone signing and validation.</li>
+            <li>Full GitHub README documentation of attack and defence.</li>
+          </ul>
+        </div>
+
+        <div class="project-card" data-tag="Networking">
+          <div class="project-tag">Networking</div>
+          <h3>Secure Campus Network</h3>
+          <p>Designed a multi-building campus network in Cisco Packet Tracer with VLANs, BYOD policies, and firewall rules.</p>
+          <div class="project-tech"><span>Cisco Packet Tracer</span><span>VLANs</span><span>Firewall</span></div>
+          <button class="project-expand btn-ghost small">Details ↓</button>
+          <ul class="project-detail-list" hidden>
+            <li>Segmented faculty, student, and guest traffic via VLANs.</li>
+            <li>Simulated real-world attacks and developed mitigation strategies.</li>
+          </ul>
+        </div>
+
+        <div class="project-card" data-tag="Hardware">
+          <div class="project-tag">Hardware</div>
+          <h3>RISC-V Processor</h3>
+          <p>Implemented single-cycle and pipelined RISC-V datapaths in Verilog with all 42 instructions and two branch predictors.</p>
+          <div class="project-tech"><span>Verilog</span><span>Vivado</span><span>RISC-V</span></div>
+          <button class="project-expand btn-ghost small">Details ↓</button>
+          <ul class="project-detail-list" hidden>
+            <li>Hazard detection unit for data and control hazards.</li>
+            <li>Branch prediction comparison: static vs. tournament predictor.</li>
+          </ul>
+        </div>
+
+        <div class="project-card" data-tag="Mobile">
+          <div class="project-tag">Mobile</div>
+          <h3>EcoVibe App</h3>
+          <p>Built a gamified recycling awareness mobile app with a 6-member team using React Native and Node.js.</p>
+          <div class="project-tech"><span>React Native</span><span>Node.js</span><span>MongoDB</span></div>
+          <button class="project-expand btn-ghost small">Details ↓</button>
+          <ul class="project-detail-list" hidden>
+            <li>Gamified challenges with leaderboards and streak tracking.</li>
+            <li>Push notifications and location-based recycling centre finder.</li>
+          </ul>
+        </div>
+
+        <div class="project-card" data-tag="Web">
+          <div class="project-tag">Web</div>
+          <h3>Digital Circuit Simulator</h3>
+          <p>Developed a GUI-based digital circuit simulator and a Unity game for an AUB inter-university competition.</p>
+          <div class="project-tech"><span>Python</span><span>Unity</span><span>C#</span><span>OOP</span></div>
+          <button class="project-expand btn-ghost small">Details ↓</button>
+          <ul class="project-detail-list" hidden>
+            <li>Drag-and-drop logic gate canvas with truth table generation.</li>
+            <li>Unity game placed top 5 in AUB competition.</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── GITHUB ── -->
+  <section id="github" class="section">
+    <div class="container">
+      <div class="section-label">05 — GitHub</div>
+      <h2 class="section-title">Live Repositories</h2>
+      <p class="section-sub">Fetched live from the GitHub API</p>
+      <div id="github-loading" class="loading-state">
+        <div class="spinner"></div><span>Fetching repos…</span>
+      </div>
+      <div id="github-error" class="error-state" hidden>
+        <p>Could not load repositories.</p>
+        <button id="github-retry" class="btn-cta small">Retry</button>
+      </div>
+      <div id="github-cards" class="repo-grid"></div>
+    </div>
+  </section>
+
+  <!-- ── CONTACT ── -->
+  <section id="contact" class="section section-dark">
+    <div class="container">
+      <div class="section-label light">06 — Contact</div>
+      <h2 class="section-title light">Let's Connect</h2>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-item">
+            <span class="ci-icon">📧</span>
+            <a href="mailto:Samarthabet@aucegypt.edu">Samarthabet@aucegypt.edu</a>
+          </div>
+          <div class="contact-item">
+            <span class="ci-icon">📞</span>
+            <a href="tel:+201093036682">+20 109 303 6682</a>
+          </div>
+          <div class="contact-item">
+            <span class="ci-icon">💼</span>
+            <a href="https://www.linkedin.com/in/samar-ashraf-mohamed-thabet-ahmed" target="_blank" rel="noopener">LinkedIn</a>
+          </div>
+          <div class="contact-item">
+            <span class="ci-icon">🐙</span>
+            <a href="https://github.com/SamarAhmed1" target="_blank" rel="noopener">github.com/SamarAhmed1</a>
+          </div>
+          <div class="contact-item">
+            <span class="ci-icon">📍</span>
+            <span>Cairo, Egypt</span>
+          </div>
+        </div>
+        <div class="contact-form-wrap">
+          <form id="contactForm" novalidate>
+            <div class="form-field">
+              <label for="contactName">Full Name</label>
+              <input id="contactName" type="text" placeholder="Your name" autocomplete="name" />
+              <p class="field-error" id="nameError" hidden>Please enter your name.</p>
+            </div>
+            <div class="form-field">
+              <label for="contactEmail">Email Address</label>
+              <input id="contactEmail" type="email" placeholder="you@example.com" autocomplete="email" />
+              <p class="field-error" id="emailError" hidden>Please enter a valid email.</p>
+            </div>
+            <div class="form-field">
+              <label for="contactMessage">Message</label>
+              <textarea id="contactMessage" rows="5" placeholder="What's on your mind?"></textarea>
+              <p class="field-error" id="messageError" hidden>Please write a message.</p>
+            </div>
+            <button type="submit" class="btn-cta">Send Message →</button>
+            <p class="success-msg" id="formSuccess" hidden>✓ Message sent! I'll get back to you soon.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer id="footer">
+    <div class="container footer-inner">
+      <span>© 2026 Samar Ahmed</span>
+      <span class="footer-dot">·</span>
+      <span>Built with HTML, CSS & JS</span>
+      <span class="footer-dot">·</span>
+      <a href="#hero">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

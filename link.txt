@@ -1,0 +1,4 @@
+Portfolio URL: https://samarahmed1.github.io/WBS_Assignment3/
+
+(To deploy the enhanced Mini Project version, push the contents of this ZIP to your GitHub repo
+and enable GitHub Pages from Settings → Pages → Branch: main → / (root).)
